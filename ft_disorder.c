@@ -12,28 +12,6 @@
 
 #include "push_swap.h"
 
-<<<<<<< HEAD
-int	ft_disorder(t_list *a)
-{
-	int	mistakes;
-	int pairs;
-	t_list	*curr;
-
-	curr = a->next;
-	mistakes = 0;
-	pairs = 0;
-	while (a->next)
-	{
-		while (curr->next)
-		{
-			pairs++;
-			if (a->value > curr->value)
-				mistakes++;
-			curr = curr->next;
-		}
-		a = a->next;
-	}
-=======
 float	ft_disorder(t_list *lst)
 {
 	float	mistakes;
@@ -58,6 +36,5 @@ float	ft_disorder(t_list *lst)
 	}
 	if (pairs == 0)
 		return (0);
->>>>>>> fd3adf0 (update)
 	return (mistakes / pairs);
 }

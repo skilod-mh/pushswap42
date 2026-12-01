@@ -43,8 +43,8 @@ int	ft_valid_atoi(char *str, int *num)
 		return (-1);
 	i = 0;
     if (str[i] == '\0')
-        return (-1);
-	if (str[i] == '-' || str[i] == '+')
+    	return (-1);
+	else if (str[i] == '-' || str[i] == '+')
 	{
 		if (str[i++] == '-')
 			k *= -1;

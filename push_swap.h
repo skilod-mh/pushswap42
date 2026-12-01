@@ -25,17 +25,11 @@ typedef struct s_list
 	struct s_list	*next;
 }					t_list;
 
-<<<<<<< HEAD
-int				ft_disorder(t_list a);
-void			ft_lstadd_back(t_list **lst, t_list *new);
-t_list			*ft_lstnew(int value);
-unsigned int	ft_lstsize(t_list *lst);
-void			*ft_lst_last(t_list *lst);
-int	ft_atoi		(char *agrv[], int *num);
-=======
 int				ft_valid_atoi(char *str, int *num);
 int				main(int argc, char **argv);
 int				ft_strncmp(const char *s1, const char *s2, size_t n);
+int				ft_strategy_selecter(char *av, int *i);
+unsigned int	ft_lstsize(t_list *lst);
 char			**ft_split(char const *s, char c);
 void			ft_lstadd_back(t_list **lst, t_list *new);
 void			ft_lstfree(t_list **lst);
@@ -54,9 +48,13 @@ void			ft_rr(t_list **a, t_list **b);
 void			ft_rra(t_list **a);
 void			ft_rrb(t_list **b);
 void			ft_rrr(t_list **a, t_list **b);
+void			ft_simple_sort(t_list **a, t_list *b);
+void			ft_adaptive_sort(t_list **a, t_list *b);
+void			ft_complex_sort(t_list **a, t_list *b);
+void			ft_medium_sort(t_list **a, t_list *b);
+void			ft_set_algo(t_list **a, t_list *b, int stg_flag);
 float			ft_disorder(t_list *a);
 t_list			*ft_lstnew(int value);
 t_list			*ft_lst_last(t_list *lst);
->>>>>>> fd3adf0 (update)
 
 #endif

@@ -29,11 +29,7 @@ t_list	*ft_lstnew(int value)
 void	ft_lstadd_back(t_list **lst, t_list *new)
 {
 	t_list	*curr;
-<<<<<<< HEAD
-	
-=======
 
->>>>>>> fd3adf0 (update)
 	if (!lst || !new)
 		return ;
 	if (*lst == NULL)
@@ -51,7 +47,6 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	new->next = NULL;
 }
 
-<<<<<<< HEAD
 unsigned int	ft_lstsize(t_list *lst)
 {
 	unsigned int	i;
@@ -67,8 +62,6 @@ unsigned int	ft_lstsize(t_list *lst)
 	return (i);
 }
 
-=======
->>>>>>> fd3adf0 (update)
 t_list	*ft_lst_last(t_list *lst)
 {
 	if (!lst)
