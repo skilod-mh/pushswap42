@@ -66,6 +66,6 @@ int main(int argc, char **argv)
         ft_lstfree(&a);
         return (-1);
     }
-    ft_set_algo(&a, b, stg_flag);
+    ft_set_algo(&a, &b, stg_flag);
     return (0);
 }

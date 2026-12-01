@@ -29,7 +29,7 @@ int    ft_strategy_selecter(char *av, int *i)
         return (0);
 }
 
-void ft_set_algo(t_list **a, t_list *b, int stg_flag)
+void ft_set_algo(t_list **a, t_list **b, int stg_flag)
 {
     if (stg_flag == 1)
     {
