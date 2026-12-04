@@ -19,3 +19,15 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 		return (0);
     return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }
+
+int ft_sqrt(int n)
+{
+	int	i;
+
+	i = 1;
+	if (n <= 0)
+		return (0);
+	while (i <= n / i)
+		i++;
+	return (i - 1);
+}

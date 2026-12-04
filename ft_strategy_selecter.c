@@ -2,9 +2,6 @@
 
 int    ft_strategy_selecter(char *av, int *i)
 {
-    int j;
-
-    j = 0;
     if (ft_strncmp(av, "--simple", 8) == 0)
     {
         *i += 1;

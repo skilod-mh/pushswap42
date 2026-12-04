@@ -6,7 +6,7 @@
 /*   By: yasaber <yasaber@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 13:16:22 by yasaber           #+#    #+#             */
-/*   Updated: 2026/11/29 01:11:19 by yasaber          ###   ########.fr       */
+/*   Updated: 2026/12/04 16:26:35 by yasaber          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,9 @@ int				ft_valid_atoi(char *str, int *num);
 int				main(int argc, char **argv);
 int				ft_strncmp(const char *s1, const char *s2, size_t n);
 int				ft_strategy_selecter(char *av, int *i);
+int				ft_sqrt(int n);
+int 			ft_find_min(t_list *a);
+int				ft_is_listed(t_list *a);
 unsigned int	ft_lstsize(t_list *lst);
 char			**ft_split(char const *s, char c);
 void			ft_lstadd_back(t_list **lst, t_list *new);

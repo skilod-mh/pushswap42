@@ -10,4 +10,5 @@ void    ft_complex_sort(t_list **a, t_list **b)
         curr = curr->next;
         *b = (*b)->next;
     }
+    write(1, "ft_complex_sort", 16);
 }
