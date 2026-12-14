@@ -112,7 +112,7 @@ void    ft_medium_sort(t_list **a, t_list **b)
     size = ft_lstsize(*a);
     chunk_size = ft_cal_chunksize(*a);
     min_rank = 0;
-    while(min_rank < size)
+    while(min_rank < size && ft_is_listed(*a) == 0)
     {
         max_rank = chunk_size +  min_rank - 1;
         if (max_rank >= size)
