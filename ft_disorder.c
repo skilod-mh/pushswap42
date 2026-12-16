@@ -3,19 +3,19 @@
 /*                                                        :::      ::::::::   */
 /*   ft_disorder.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mohoussa <mohoussa@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mohoussa <mohoussa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 12:00:48 by yasaber           #+#    #+#             */
-/*   Updated: 2026/12/09 16:20:46 by mohoussa         ###   ########.fr       */
+/*   Updated: 2026/12/16 16:33:19 by mohoussa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-float	ft_disorder(t_list *lst)
+float	ft_disorder(t_list *lst, t_bench *bench)
 {
 	float	mistakes;
-	float pairs;
+	float	pairs;
 	t_list	*curr;
 
 	mistakes = 0;
@@ -36,5 +36,6 @@ float	ft_disorder(t_list *lst)
 	}
 	if (pairs == 0)
 		return (0);
+	bench->dis = mistakes / pairs;
 	return (mistakes / pairs);
 }

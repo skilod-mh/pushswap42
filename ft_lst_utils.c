@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lst_utils.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mohoussa <mohoussa@student.1337.ma>        +#+  +:+       +#+        */
+/*   By: mohoussa <mohoussa@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 14:46:49 by yasaber           #+#    #+#             */
-/*   Updated: 2026/12/08 16:02:34 by mohoussa         ###   ########.fr       */
+/*   Updated: 2026/12/16 16:36:29 by mohoussa         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ unsigned int	ft_lstsize(t_list *lst)
 t_list	*ft_lst_last(t_list *lst)
 {
 	if (!lst)
-		return(NULL);
+		return (NULL);
 	while (lst->next)
 	{
 		lst = lst->next;
@@ -74,7 +74,7 @@ t_list	*ft_lst_last(t_list *lst)
 	return (lst);
 }
 
-void ft_lstfree(t_list **lst)
+void	ft_lstfree(t_list **lst)
 {
 	t_list	*curr;
 
@@ -88,11 +88,4 @@ void ft_lstfree(t_list **lst)
 		curr = *lst;
 	}
 	free(*lst);
-}
-void	ft_lstadd_front(t_list **lst, t_list *new)
-{
-	if (!lst || !new)
-		return ;
-	new -> next = *lst;
-	*lst = new;
 }
